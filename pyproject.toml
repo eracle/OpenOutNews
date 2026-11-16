@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Explore/exploit news curation for a newsletter: fetch candidates, judge them against a brief, print a CSV."
 readme = "README.md"
 requires-python = ">=3.11"
-license = "GPL-3.0-or-later"
+license = "Apache-2.0"
 license-files = ["LICENCE.md"]
 authors = [{ name = "OpenOutNews", email = "hello@openoutreach.app" }]
 keywords = [
@@ -23,7 +23,7 @@ classifiers = [
     "Development Status :: 2 - Pre-Alpha",
     "Environment :: Console",
     "Intended Audience :: Developers",
-    "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
+    "License :: OSI Approved :: Apache Software License",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
@@ -35,7 +35,7 @@ dependencies = [
     "scikit-learn>=1.4,<2",
     "scipy>=1.11,<2",
     "numpy>=1.26,<3",
-    "openoutlearn>=0.1.8,<1",
+    "openoutlearn>=0.1.9,<1",
     # 2.57 is the first that knows Claude Sonnet 5.5 and Opus 5.5 reject a forced tool call,
     # as in OpenOutFind.
     "pydantic-ai-slim[anthropic,openai]>=2.57,<3",
