@@ -35,7 +35,7 @@ dependencies = [
     "scikit-learn>=1.4,<2",
     "scipy>=1.11,<2",
     "numpy>=1.26,<3",
-    "openoutlearn>=1.0.10,<2",
+    "openoutlearn>=1.0.0,<2",
     # 2.57 is the first that knows Claude Sonnet 5.5 and Opus 5.5 reject a forced tool call,
     # as in OpenOutFind.
     "pydantic-ai-slim[anthropic,openai]>=2.57,<3",
